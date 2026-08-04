@@ -1,5 +1,5 @@
 # favorite food
 
-apple---
+apple---　mango
 oranges
 banana
